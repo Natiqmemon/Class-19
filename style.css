@@ -1,0 +1,19 @@
+.container{
+    border: 20px solid purple;
+    height: 700px;
+    width: 800px;
+    display: grid;
+    /* grid-template-columns: 100px 500px;
+    grid-template-rows: 250px 130px; */
+    /* fr Fractional unit */
+    /* grid-template-columns: 1fr ; */
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(2, 230px);
+
+}
+
+.container div{
+    border: 5px solid green;
+    /* height: 100px;
+    width: 100px; */
+}
